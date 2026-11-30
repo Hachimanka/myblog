@@ -34,7 +34,7 @@ export default function Footer() {
 									href="https://linkedin.com/in/leonard-forrosuelo-6411933a3"
 									target="_blank"
 									rel="noreferrer"
-									className={`${linkHoverClass} whitespace-nowrap text-xs font-medium text-white/90 hover:text-white sm:text-sm`}
+									className={`${linkHoverClass} break-all text-xs font-medium text-white/90 hover:text-white sm:text-sm`}
 								>
 									linkedin.com/in/leonard-forrosuelo-6411933a3
 								</Link>
@@ -46,7 +46,7 @@ export default function Footer() {
 									href="https://web.facebook.com/forrosueloleonard.lape"
 									target="_blank"
 									rel="noreferrer"
-									className={`${linkHoverClass} text-sm font-medium text-white/90 hover:text-white`}
+									className={`${linkHoverClass} break-all text-sm font-medium text-white/90 hover:text-white`}
 								>
 									web.facebook.com/forrosueloleonard.lape
 								</Link>
@@ -60,7 +60,7 @@ export default function Footer() {
 									href="https://github.com/Hachimanka"
 									target="_blank"
 									rel="noreferrer"
-									className={`${linkHoverClass} text-sm font-medium text-white/90 hover:text-white`}
+									className={`${linkHoverClass} break-all text-sm font-medium text-white/90 hover:text-white`}
 								>
 									github.com/Hachimanka
 								</Link>
