@@ -5,6 +5,8 @@ import MasteredTechSection from "../components/masteredtechsection";
 import AboutMeSection from "../components/aboutmesection";
 import OtherTechStack from "../components/othertechstack";
 import SecondLastSection from "../components/2ndlastsection";
+import ExperienceSection from "../components/experiencesection";
+import RobotArmSection from "../components/robotarmsection";
 import Footer from "../components/footer";
 
 export default function Home() {
@@ -13,6 +15,8 @@ export default function Home() {
       <Navbar />
       <FirstSection />
       <SecondSection />
+			<ExperienceSection />
+			<RobotArmSection />
 			<MasteredTechSection />
 			<AboutMeSection />
       <OtherTechStack />

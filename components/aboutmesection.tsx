@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import aboutA1 from "../assets/aboutme/A1.jpeg";
 import aboutA2 from "../assets/aboutme/A2.jpeg";
-import aboutA3 from "../assets/aboutme/A3.jpeg";
 import aboutA4 from "../assets/aboutme/A4.jpeg";
 import aboutA5 from "../assets/aboutme/A5.jpg";
 import aboutA6 from "../assets/aboutme/A6.jpg";
@@ -253,9 +252,34 @@ export default function AboutMeSection() {
 					ABOUT ME
 				</h2>
 
+				<div className="mt-8 grid gap-8 text-[#2f4f70] md:hidden">
+					<div className="relative mx-auto aspect-3/4 w-full max-w-64 overflow-hidden rounded-[15px]">
+						<Image src={aboutA6} alt="Main about portrait" fill sizes="256px" className="object-cover" />
+					</div>
+					<div className="text-center">
+						<p className="text-5xl font-bold leading-none">+10</p>
+						<p className="mt-2 text-2xl font-semibold leading-tight">Programming Languages Experience</p>
+						<p className="mt-6 text-3xl font-semibold leading-tight">Leonard L. Forrosuelo</p>
+						<p className="mt-2 text-lg font-semibold">BS Computer Engineering student</p>
+						<p className="mt-4 text-base leading-relaxed text-[#426285]">
+							I am a curious and driven individual who enjoys exploring new ideas and improving my skills
+							through hands-on experience. I find joy in creating useful solutions, working with others,
+							and turning concepts into real applications. I am always eager to learn, grow, and take on
+							challenges that help me become better in my field.
+						</p>
+					</div>
+					<div className="grid grid-cols-2 gap-3">
+						{[aboutA1, aboutA5, aboutA2, aboutA4].map((img, i) => (
+							<div key={i} className="relative aspect-4/3 overflow-hidden rounded-[15px]">
+								<Image src={img} alt={`About collage ${i + 1}`} fill sizes="(max-width: 768px) 45vw, 200px" className="object-cover" />
+							</div>
+						))}
+					</div>
+				</div>
+
 				<div
 					ref={boxRef}
-					className="relative mt-8 overflow-hidden px-5 py-8 sm:px-8 md:mt-10 md:px-12 md:py-12"
+					className="relative mt-8 hidden overflow-hidden px-5 py-8 sm:px-8 md:mt-10 md:block md:px-12 md:py-12"
 				>
 					<div
 						className="absolute inset-0 flex items-center justify-center px-4 py-6 sm:px-8 md:px-10"

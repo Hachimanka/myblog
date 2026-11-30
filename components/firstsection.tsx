@@ -4,8 +4,6 @@ import Image from "next/image";
 import { Damion } from "next/font/google";
 import { useEffect, useRef, useState } from "react";
 import myFace from "../assets/firstpage/MyFace.png";
-import myFace2 from "../assets/firstpage/myface2.png";
-import myFace3 from "../assets/firstpage/myface3.png";
 import myFace4 from "../assets/firstpage/myface4.png";
 import facebookIcon from "../assets/footer/facebook.png";
 import githubIcon from "../assets/footer/github.png";
@@ -63,13 +61,56 @@ export default function FirstSection() {
 		<section
 			id="about"
 			ref={sectionRef}
-			className="w-full min-h-[calc(110vh-64px)] overflow-x-hidden bg-[#d7d9e1] pb-2 pt-28 transition-[filter,opacity] duration-300 sm:pt-14 md:pb-4"
+			className="w-full overflow-x-hidden bg-[#d7d9e1] pb-2 pt-14 transition-[filter,opacity] duration-300 md:min-h-[calc(110vh-64px)] md:pb-4"
 			style={{
 				opacity: sectionOpacity,
 				filter: `blur(${sectionBlurPx.toFixed(2)}px)`,
 			}}
 		>
-			<div className="flex h-full w-full flex-col">
+			<div className="px-4 pb-6 pt-6 sm:px-8 md:hidden">
+				<div className="mx-auto max-w-xl">
+					<div className="slide-in-top-down relative flex justify-center overflow-hidden rounded-2xl bg-[#4A6F76] pt-8">
+						<div className="pointer-events-none absolute left-1/2 top-6 h-56 w-56 -translate-x-1/2 rounded-full border border-white/25" />
+						<Image
+							src={myFace}
+							alt="Leonard profile"
+							width={360}
+							height={380}
+							priority
+							className="relative h-auto w-52 object-contain sm:w-60"
+						/>
+					</div>
+
+					<article className="slide-in-card relative -mt-4 rounded-2xl bg-[#758aa0] p-5 text-white shadow-lg sm:p-7">
+						<h1 className="text-3xl font-semibold leading-tight sm:text-4xl">
+							<span className={`${damion.className} mr-2 text-5xl font-normal`}>Hi!</span>
+							I&apos;m Leonard,
+						</h1>
+						<p className="mt-2 text-lg leading-6 text-white/90">and I am a passionate full-stack developer!</p>
+						<p className="mt-4 text-base leading-7">
+							I build web and mobile applications with a focus on backend development, including APIs,
+							databases, and server-side logic. I have experience creating efficient and scalable
+							systems while also having basic knowledge in UI design and full-stack development.
+						</p>
+						<ul className="mt-5 space-y-2 text-sm font-medium text-white/90">
+							<li className="flex items-center gap-2 break-all">
+								<Image src={facebookIcon} alt="Facebook" width={14} height={14} className="h-3.5 w-3.5 shrink-0 object-contain" />
+								web.facebook.com/forrosueloleonard.lape
+							</li>
+							<li className="flex items-center gap-2">
+								<Image src={githubIcon} alt="GitHub" width={14} height={14} className="h-3.5 w-3.5 shrink-0 object-contain" />
+								github.com/Hachimanka
+							</li>
+							<li className="flex items-center gap-2">
+								<Image src={phoneIcon} alt="Phone" width={14} height={14} className="h-3.5 w-3.5 shrink-0 object-contain" />
+								(+63)936-5314-156
+							</li>
+						</ul>
+					</article>
+				</div>
+			</div>
+
+			<div className="hidden h-full w-full flex-col md:flex">
 				<div className="relative z-0 -mt-28 -mb-10 px-4 pb-0 pt-0 sm:-mt-14 sm:-mb-12 sm:px-6 md:-mb-20 md:px-10 md:pt-2">
 					<div className={`slide-in-top-down ${hoverClass} mx-auto h-34 w-[82%] rounded-b-md bg-[#4A6F76] sm:h-40 sm:w-[74%] md:h-74 md:w-[60%]`} />
 				</div>
@@ -91,7 +132,6 @@ export default function FirstSection() {
 									alt="Leonard profile"
 									width={360}
 									height={380}
-									priority
 									className="h-auto w-full object-contain mask-[linear-gradient(to_bottom,black_0%,black_86%,transparent_100%)]"
 								/>
 							</div>
@@ -126,7 +166,7 @@ export default function FirstSection() {
 								</span>
 								<span className="inline-flex items-center gap-2">
 									<Image src={githubIcon} alt="GitHub" width={14} height={14} className="h-3.5 w-3.5 object-contain" />
-									github.com/Hachimimaka
+									github.com/Hachimanka
 								</span>
 								<span className="inline-flex items-center gap-2">
 									<Image src={phoneIcon} alt="Phone" width={14} height={14} className="h-3.5 w-3.5 object-contain" />

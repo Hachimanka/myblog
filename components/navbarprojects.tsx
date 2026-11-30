@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useEffect, useState } from "react";
 import arrowIcon from "../assets/navbar/arrow.png";
+import { useTheme } from "./usetheme";
 import myLogo from "../assets/navbar/mylogo.png";
 
 type NavbarProjectsProps = {
@@ -12,29 +12,10 @@ type NavbarProjectsProps = {
 };
 
 export default function NavbarProjects({ backgroundColor = "#49627a", backHref = "/" }: NavbarProjectsProps) {
-	const [isDarkMode, setIsDarkMode] = useState(false);
+	const { isDarkMode, toggleDarkMode } = useTheme();
 
-	const applyTheme = (dark: boolean) => {
-		document.documentElement.classList.toggle("dark-mode", dark);
-		document.body.classList.toggle("dark-mode", dark);
-	};
 
-	const toggleDarkMode = () => {
-		setIsDarkMode((prev) => {
-			const next = !prev;
-			applyTheme(next);
-			window.localStorage.setItem("theme", next ? "dark" : "light");
-			return next;
-		});
-	};
 
-	useEffect(() => {
-		const savedTheme = window.localStorage.getItem("theme");
-		const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-		const shouldUseDark = savedTheme ? savedTheme === "dark" : prefersDark;
-		setIsDarkMode(shouldUseDark);
-		applyTheme(shouldUseDark);
-	}, []);
 
 	return (
 		<header className="slide-in-top-down w-full text-white" style={{ backgroundColor }}>
