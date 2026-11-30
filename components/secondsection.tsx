@@ -109,7 +109,7 @@ export default function SecondSection() {
 									alt="Lemivon preview"
 									width={380}
 									height={230}
-									className="h-auto w-48 object-contain md:w-60"
+									className="h-auto w-48 object-contain md:w-60 xl:w-72"
 								/>
 							</div>
 
@@ -156,7 +156,7 @@ export default function SecondSection() {
 									alt="TecnnecT preview"
 									width={380}
 									height={230}
-									className="h-auto w-48 object-contain md:w-60"
+									className="h-auto w-48 object-contain md:w-60 xl:w-72"
 								/>
 							</div>
 						</div>
