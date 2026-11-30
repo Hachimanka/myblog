@@ -142,12 +142,15 @@ export default function FirstSection() {
 				<div
 					className={`slide-in-top-down ${hoverClass} absolute left-[20%] top-0 h-[42%] w-[46%] rounded-b-2xl bg-brand-block`}
 				/>
-				{/* Light block from the left edge down to the bottom. The photo lives inside it and is
-				    sized from the block's height, so the two always line up (as in the original design). */}
-				<div
-					className={`slide-in-left-right ${hoverClass} absolute bottom-0 left-0 z-10 h-[62%] w-[47%] rounded-tr-2xl bg-brand-tint`}
-				>
-					<div className="absolute bottom-0 left-1/2 aspect-[360/380] h-[86%] max-w-[90%] -translate-x-1/2">
+				{/* Frame (not animated) shared by the light block and the photo, so they always line up.
+				    The block and the photo are siblings, so each keeps its own hover animation. */}
+				<div className="absolute bottom-[6%] left-0 z-10 h-[56%] w-[47%]">
+					<div
+						className={`slide-in-left-right ${hoverClass} absolute inset-0 rounded-r-2xl bg-brand-tint`}
+					/>
+
+					{/* Photo sized from the block, centred, hanging below its bottom edge with a soft fade */}
+					<div className="absolute -bottom-[9%] left-1/2 aspect-[360/380] h-[92%] max-w-[90%] -translate-x-1/2">
 						<div className="pointer-events-none absolute left-1/2 top-[-12%] aspect-square w-[98%] -translate-x-1/2 rounded-full border border-brand/25" />
 						<div className="pointer-events-none absolute left-1/2 top-[-1%] aspect-square w-[70%] -translate-x-1/2 rounded-full border border-brand/35" />
 						<div
@@ -155,14 +158,25 @@ export default function FirstSection() {
 							onMouseEnter={() => setIsFaceHovered(true)}
 							onMouseLeave={() => setIsFaceHovered(false)}
 						>
+							{/* Both faces are loaded up front and cross-faded, so the hover swap is instant. */}
 							<Image
-								src={isFaceHovered ? myFace4 : myFace}
+								src={myFace}
 								alt="Leonard profile"
 								width={360}
 								height={380}
-								sizes="(min-width: 1280px) 480px, 30vw"
-								className="block h-full w-full object-contain object-bottom"
+								sizes="(min-width: 1024px) 30vw, 360px"
+								className={`block h-full w-full object-contain object-bottom mask-[linear-gradient(to_bottom,black_0%,black_86%,transparent_100%)] transition-opacity duration-150 ${isFaceHovered ? "opacity-0" : "opacity-100"}`}
 							/>
+							<Image
+								src={myFace4}
+								alt=""
+								aria-hidden="true"
+								width={360}
+								height={380}
+								sizes="(min-width: 1024px) 30vw, 360px"
+								className={`absolute inset-0 h-full w-full object-contain object-bottom mask-[linear-gradient(to_bottom,black_0%,black_86%,transparent_100%)] transition-opacity duration-150 ${isFaceHovered ? "opacity-100" : "opacity-0"}`}
+							/>
+							<div className="pointer-events-none absolute inset-x-0 bottom-0 h-3 bg-page/30 backdrop-blur-[1px]" />
 						</div>
 					</div>
 				</div>
