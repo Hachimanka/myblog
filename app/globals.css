@@ -1,48 +1,98 @@
 @import "tailwindcss";
 
+/* `dark:` utilities follow the site's own toggle (class on <html>), not the OS setting. */
+@custom-variant dark (&:where(.dark-mode, .dark-mode *));
+
+/* RoboCoach palette. Light values here, dark values under html.dark-mode. */
 :root {
-  --background: #f5f7f4;
-  --foreground: #1e2b34;
+  --page: #f5f7f4;
+  --surface: #ffffff;
+  --surface-soft: #eef2e5;
+  --line: #e0e4e1;
+  --ink: #1e2b34;
+  --ink-2: #3b4852;
+  --muted: #5b6670;
+  --brand: #3f7a17;
+  --brand-strong: #2f5e10;
+  --brand-soft: #d3f0bc;
+  --brand-tint: #dfe9d3;
+  --brand-block: #3f7a17;
+  --band: #1e2b34;
+  --footer: #0f1419;
+  --nav: rgba(255, 255, 255, 0.82);
+  /* Project brand colours, lifted in dark mode for contrast. */
+  --lemivon: #0f8a9c;
+  --tecnnect: #a50817;
+  --studyta: #6f422b;
+  --tlc: #006b5f;
+  color-scheme: light;
+}
+
+html.dark-mode {
+  --page: #0f1419;
+  --surface: #182129;
+  --surface-soft: #1c2a1a;
+  --line: #27323b;
+  --ink: #e8edf0;
+  --ink-2: #c4cdd3;
+  --muted: #94a1ab;
+  --brand: #8fd16a;
+  --brand-strong: #aed991;
+  --brand-soft: #24381a;
+  --brand-tint: #1b2a18;
+  --brand-block: #2f5e10;
+  --band: #141c23;
+  --footer: #0a0e12;
+  --nav: rgba(15, 20, 25, 0.82);
+  --lemivon: #3cc3d6;
+  --tecnnect: #ff6b78;
+  --studyta: #d9a27c;
+  --tlc: #3cc7b4;
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-background: var(--page);
+  --color-foreground: var(--ink);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-block: var(--brand-block);
+  --color-band: var(--band);
+  --color-footer: var(--footer);
+  --color-nav: var(--nav);
+  --color-lemivon: var(--lemivon);
+  --color-tecnnect: var(--tecnnect);
+  --color-studyta: var(--studyta);
+  --color-tlc: var(--tlc);
+  --font-sans: var(--font-poppins);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   margin: 0;
   padding: 0;
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--page);
+  color: var(--ink);
   font-family: var(--font-poppins), "Century Gothic", CenturyGothic, sans-serif;
 }
 
 html,
 body {
-  transition: background-color 220ms ease, color 220ms ease, filter 220ms ease;
+  transition: background-color 220ms ease, color 220ms ease;
 }
 
-html.dark-mode {
-  filter: invert(1) hue-rotate(180deg);
-}
-
-html.dark-mode img,
-html.dark-mode picture,
-html.dark-mode video,
-html.dark-mode canvas,
-html.dark-mode iframe,
-html.dark-mode svg {
-  filter: invert(1) hue-rotate(180deg);
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem; /* fixed navbar height */
 }
 
 @keyframes slideInCard {
@@ -101,7 +151,7 @@ html.dark-mode svg {
 @keyframes typingCaret {
   0%,
   49% {
-    border-right-color: rgba(30, 43, 52, 0.9);
+    border-right-color: var(--ink);
   }
   50%,
   100% {
@@ -170,7 +220,7 @@ html.dark-mode svg {
   display: inline-block;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 2px solid rgba(30, 43, 52, 0.9);
+  border-right: 2px solid var(--ink);
   animation:
     typingReveal 2100ms steps(24, end) 250ms infinite alternate,
     typingCaret 900ms steps(1, end) 250ms infinite;
@@ -181,7 +231,7 @@ html.dark-mode svg {
   display: inline-block;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 2px solid rgba(30, 43, 52, 0.9);
+  border-right: 2px solid var(--ink);
   animation:
     typingReveal 1200ms steps(11, end) both,
     typingCaret 700ms steps(1, end) 1200ms 2;

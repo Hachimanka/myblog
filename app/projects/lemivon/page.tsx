@@ -244,11 +244,11 @@ export default function LemivonProjectPage() {
 
 
 	return (
-		<main className="min-h-screen bg-[#f5f7f4]">
+		<main className="min-h-screen bg-page">
 			<NavbarProjects backgroundColor="#0f8a9c" backHref="/allprojects" />
 
 			<div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 md:px-10">
-				<h1 ref={titleRef} className="mb-12 text-center text-4xl font-semibold text-[#0f8a9c] md:mb-16 md:text-5xl">
+				<h1 ref={titleRef} className="mb-12 text-center text-4xl font-semibold text-lemivon md:mb-16 md:text-5xl">
 					<span className="inline-block">{typedTitle}</span>
 				</h1>
 
@@ -265,12 +265,12 @@ export default function LemivonProjectPage() {
 						</div>
 
 						<div ref={projectLinkRef} className={`${projectLinkVisible ? "slide-in-bottom-up" : "opacity-0"} mt-5 text-center`}>
-							<h2 className="text-xl font-semibold text-[#0f8a9c]">Project link</h2>
+							<h2 className="text-xl font-semibold text-lemivon">Project link</h2>
 							<Link
 								href="https://study-taa.vercel.app/"
 								target="_blank"
 								rel="noreferrer"
-								className="text-sm font-medium text-[#1e2b34] underline-offset-2 hover:underline"
+								className="text-sm font-medium text-ink underline-offset-2 hover:underline"
 							>
 								study-taa.vercel.app
 							</Link>
@@ -285,8 +285,8 @@ export default function LemivonProjectPage() {
 							data-detail-index={0}
 							className={detailVisible[0] ? "slide-in-card" : "opacity-0"}
 						>
-							<h2 className="text-2xl font-semibold text-[#0f8a9c] md:text-2xl">Description</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
+							<h2 className="text-2xl font-semibold text-lemivon md:text-2xl">Description</h2>
+							<p className="mt-2 text-justify text-lg leading-relaxed text-ink">
 								Lemivon is a modern study platform that uses AI to help users
 								organize materials and improve learning efficiency. I was
 								responsible for the backend development and contributed to
@@ -302,8 +302,8 @@ export default function LemivonProjectPage() {
 							data-detail-index={1}
 							className={detailVisible[1] ? "slide-in-card" : "opacity-0"}
 						>
-							<h2 className="text-2xl font-semibold text-[#0f8a9c] md:text-2xl">Role</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
+							<h2 className="text-2xl font-semibold text-lemivon md:text-2xl">Role</h2>
+							<p className="mt-2 text-justify text-lg leading-relaxed text-ink">
 								I focused on backend development, API integration, and database
 								design while also contributing to frontend implementation and
 								overall product stability.
@@ -317,8 +317,8 @@ export default function LemivonProjectPage() {
 							data-detail-index={2}
 							className={detailVisible[2] ? "slide-in-card" : "opacity-0"}
 						>
-							<h2 className="text-2xl font-semibold text-[#0f8a9c] md:text-2xl">Challenges and Solution</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
+							<h2 className="text-2xl font-semibold text-lemivon md:text-2xl">Challenges and Solution</h2>
+							<p className="mt-2 text-justify text-lg leading-relaxed text-ink">
 								One challenge was maintaining performance while handling many
 								study resources and user interactions. I optimized backend
 								queries and improved data flow between services to keep the
@@ -329,7 +329,7 @@ export default function LemivonProjectPage() {
 				</section>
 
 				<section className="mt-16 md:mt-20">
-					<h2 className="text-center text-2xl font-semibold text-[#0f8a9c] md:text-xl">Quick UI</h2>
+					<h2 className="text-center text-2xl font-semibold text-lemivon md:text-xl">Quick UI</h2>
 					<div className="mt-5 flex justify-center">
 						<button
 							ref={quickUiRef}
@@ -359,17 +359,17 @@ export default function LemivonProjectPage() {
 
 			{isGalleryOpen && (
 				<div
-					className="fixed inset-0 z-70 flex items-center justify-center bg-[#1e2b34]/35 px-4 backdrop-blur-[2px]"
+					className="fixed inset-0 z-70 flex items-center justify-center bg-black/50 px-4 backdrop-blur-[2px]"
 					onClick={closeGallery}
 				>
 					<div
-						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#eef7fb]/88 via-[#dff0f6]/86 to-[#d3e8f1]/84 p-4 shadow-[0_20px_60px_rgba(30,43,52,0.22)] backdrop-blur-md md:p-6"
+						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#eef7fb]/88 via-[#dff0f6]/86 to-[#d3e8f1]/84 p-4 shadow-[0_20px_60px_rgba(30,43,52,0.22)] backdrop-blur-md md:p-6 dark:border-white/10 dark:from-surface/95 dark:via-surface/95 dark:to-surface/95"
 						onClick={(event) => event.stopPropagation()}
 					>
 						<button
 							type="button"
 							onClick={closeGallery}
-							className="absolute right-3 top-3 rounded-md border border-[#0f8a9c]/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-[#1e2b34] transition-colors hover:bg-white"
+							className="absolute right-3 top-3 rounded-md border border-lemivon/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-ink transition-colors hover:bg-white"
 						>
 							Close
 						</button>
@@ -421,7 +421,7 @@ export default function LemivonProjectPage() {
 							<button
 								type="button"
 								onClick={showPrevious}
-								className="absolute left-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#0f8a9c]/35 bg-white/80 p-2.5 text-[#1e2b34] transition-colors hover:bg-white"
+								className="absolute left-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-lemivon/35 bg-white/80 p-2.5 text-ink transition-colors hover:bg-white"
 								aria-label="Previous image"
 							>
 								<Image src={arrowIcon} alt="Previous" width={16} height={16} className="h-4 w-4 object-contain" />
@@ -430,7 +430,7 @@ export default function LemivonProjectPage() {
 							<button
 								type="button"
 								onClick={showNext}
-								className="absolute right-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#0f8a9c]/35 bg-white/80 p-2.5 text-[#1e2b34] transition-colors hover:bg-white"
+								className="absolute right-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-lemivon/35 bg-white/80 p-2.5 text-ink transition-colors hover:bg-white"
 								aria-label="Next image"
 							>
 								<Image src={arrowIcon} alt="Next" width={16} height={16} className="h-4 w-4 rotate-180 object-contain" />
@@ -438,7 +438,7 @@ export default function LemivonProjectPage() {
 						</div>
 
 						<div className="mt-4 flex items-center justify-center">
-							<p className="rounded-full border border-[#0f8a9c]/35 bg-white/80 px-4 py-1.5 text-sm font-medium text-[#1e2b34]">
+							<p className="rounded-full border border-lemivon/35 bg-white/80 px-4 py-1.5 text-sm font-medium text-ink">
 								{galleryIndex + 1} / {galleryImages.length}
 							</p>
 						</div>

@@ -1,9 +1,3 @@
-"use client";
-
-import { useState } from "react";
-
-const MODEL_URL = "/robocoach/arm.html";
-
 const specs = [
 	{ label: "Joints", value: "3-DOF + tilt servo" },
 	{ label: "Motors", value: "3× NEMA17 steppers" },
@@ -16,8 +10,6 @@ const specs = [
 ];
 
 export default function RobotArmSection() {
-	const [modelLoaded, setModelLoaded] = useState(false);
-
 	return (
 		<section id="robotarm" className="w-full bg-[#0f1419] px-4 py-14 text-white sm:px-6 md:px-10 md:py-20">
 			<div className="mx-auto w-full max-w-7xl">
@@ -65,61 +57,6 @@ export default function RobotArmSection() {
 					</div>
 				</div>
 
-				<div className="mt-10 lg:mt-14">
-					<div className="flex flex-wrap items-end justify-between gap-3">
-						<div>
-							<h3 className="text-2xl font-semibold">Interactive 3D model</h3>
-							<p className="mt-1 text-sm text-white/65">
-								Move each joint, explode the six modules, cut sections and look inside the control base.
-							</p>
-						</div>
-						<a
-							href={MODEL_URL}
-							target="_blank"
-							rel="noreferrer"
-							className="hidden rounded-full bg-white/10 px-4 py-2 text-sm font-semibold transition-colors hover:bg-white/20 lg:inline-flex"
-						>
-							Open full screen ↗
-						</a>
-					</div>
-
-					{/* Phones/tablets: open the model full screen; nested scrolling inside an embed is awkward on touch. */}
-					<a
-						href={MODEL_URL}
-						target="_blank"
-						rel="noreferrer"
-						className="group relative mt-5 flex aspect-4/3 items-center justify-center overflow-hidden rounded-2xl bg-cover bg-center shadow-[0_20px_50px_rgba(0,0,0,0.35)] sm:aspect-video lg:hidden"
-						style={{ backgroundImage: "linear-gradient(rgba(15,20,25,0.5), rgba(15,20,25,0.8)), url(/robocoach/poster.jpg)" }}
-					>
-						<span className="rounded-full bg-[#8fd16a] px-6 py-3 text-base font-semibold text-[#0b0f13] shadow-lg transition-transform group-hover:scale-105">
-							Open interactive 3D model ↗
-						</span>
-					</a>
-
-					<div className="relative mt-5 hidden h-[min(88svh,860px)] min-h-140 overflow-hidden lg:block rounded-2xl bg-[#0b0f13] shadow-[0_20px_50px_rgba(0,0,0,0.35)]">
-						{modelLoaded ? (
-							<iframe
-								src={MODEL_URL}
-								title="RoboCoach 3-DOF screen arm, interactive 3D model"
-								className="h-full w-full border-0"
-								loading="lazy"
-								allow="fullscreen"
-							/>
-						) : (
-							<button
-								type="button"
-								onClick={() => setModelLoaded(true)}
-								className="group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-cover bg-center"
-								style={{ backgroundImage: "linear-gradient(rgba(15,20,25,0.55), rgba(15,20,25,0.8)), url(/robocoach/poster.jpg)" }}
-							>
-								<span className="rounded-full bg-[#8fd16a] px-6 py-3 text-base font-semibold text-[#0b0f13] shadow-lg transition-transform group-hover:scale-105">
-									Load interactive 3D model
-								</span>
-								<span className="text-sm text-white/70">About 0.7 MB · drag to orbit, scroll to zoom</span>
-							</button>
-						)}
-					</div>
-				</div>
 			</div>
 		</section>
 	);

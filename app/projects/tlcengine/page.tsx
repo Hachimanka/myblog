@@ -230,11 +230,11 @@ export default function TlcEngineProjectPage() {
 
 
 	return (
-		<main className="min-h-screen bg-[#f5f7f4]">
+		<main className="min-h-screen bg-page">
 			<NavbarProjects backgroundColor="#006B5F" backHref="/allprojects" />
 
 			<div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 md:px-10">
-				<h1 ref={titleRef} className="mb-12 text-center text-4xl font-semibold text-[#006B5F] md:mb-16 md:text-5xl">
+				<h1 ref={titleRef} className="mb-12 text-center text-4xl font-semibold text-tlc md:mb-16 md:text-5xl">
 					<span className="inline-block">{typedTitle}</span>
 				</h1>
 
@@ -251,10 +251,10 @@ export default function TlcEngineProjectPage() {
 						</div>
 
 						<div ref={projectLinkRef} className={`${projectLinkVisible ? "slide-in-bottom-up" : "opacity-0"} mt-5 text-center`}>
-							<h2 className="text-xl font-semibold text-[#006B5F]">Project link</h2>
+							<h2 className="text-xl font-semibold text-tlc">Project link</h2>
 							<Link
 								href="#"
-								className="text-sm font-medium text-[#1e2b34] underline-offset-2 hover:underline"
+								className="text-sm font-medium text-ink underline-offset-2 hover:underline"
 							>
 								nonpoadasddfsf
 							</Link>
@@ -269,8 +269,8 @@ export default function TlcEngineProjectPage() {
 							data-detail-index={0}
 							className={detailVisible[0] ? "slide-in-card" : "opacity-0"}
 						>
-							<h2 className="text-2xl font-semibold text-[#006B5F] md:text-2xl">Description</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
+							<h2 className="text-2xl font-semibold text-tlc md:text-2xl">Description</h2>
+							<p className="mt-2 text-justify text-lg leading-relaxed text-ink">
 								TLC Engine is a scalable multi-tenant platform with role-based access and
 								separate environments per organization. I handled backend development and
 								contributed to frontend features to ensure a stable and practical product.
@@ -284,8 +284,8 @@ export default function TlcEngineProjectPage() {
 							data-detail-index={1}
 							className={detailVisible[1] ? "slide-in-card" : "opacity-0"}
 						>
-							<h2 className="text-2xl font-semibold text-[#006B5F] md:text-2xl">Role</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
+							<h2 className="text-2xl font-semibold text-tlc md:text-2xl">Role</h2>
+							<p className="mt-2 text-justify text-lg leading-relaxed text-ink">
 								I built backend services, designed data flow and access control, and also
 								supported frontend integration to keep the system efficient and reliable.
 							</p>
@@ -298,8 +298,8 @@ export default function TlcEngineProjectPage() {
 							data-detail-index={2}
 							className={detailVisible[2] ? "slide-in-card" : "opacity-0"}
 						>
-							<h2 className="text-2xl font-semibold text-[#006B5F] md:text-2xl">Challenges and Solution</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
+							<h2 className="text-2xl font-semibold text-tlc md:text-2xl">Challenges and Solution</h2>
+							<p className="mt-2 text-justify text-lg leading-relaxed text-ink">
 								A major challenge was supporting multiple tenants with isolated data and
 								stable performance. I optimized backend architecture and improved data
 								handling to keep each environment responsive and secure.
@@ -309,7 +309,7 @@ export default function TlcEngineProjectPage() {
 				</section>
 
 				<section className="mt-16 md:mt-20">
-					<h2 className="text-center text-2xl font-semibold text-[#006B5F] md:text-xl">Quick UI</h2>
+					<h2 className="text-center text-2xl font-semibold text-tlc md:text-xl">Quick UI</h2>
 					<div className="mt-5 flex justify-center">
 						<button
 							ref={quickUiRef}
@@ -339,17 +339,17 @@ export default function TlcEngineProjectPage() {
 
 			{isGalleryOpen && (
 				<div
-					className="fixed inset-0 z-70 flex items-center justify-center bg-[#1e2b34]/35 px-4 backdrop-blur-[2px]"
+					className="fixed inset-0 z-70 flex items-center justify-center bg-black/50 px-4 backdrop-blur-[2px]"
 					onClick={closeGallery}
 				>
 					<div
-						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#e8f5f2]/88 via-[#d8efe8]/86 to-[#c9e7de]/84 p-4 shadow-[0_20px_60px_rgba(30,43,52,0.22)] backdrop-blur-md md:p-6"
+						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#e8f5f2]/88 via-[#d8efe8]/86 to-[#c9e7de]/84 p-4 shadow-[0_20px_60px_rgba(30,43,52,0.22)] backdrop-blur-md md:p-6 dark:border-white/10 dark:from-surface/95 dark:via-surface/95 dark:to-surface/95"
 						onClick={(event) => event.stopPropagation()}
 					>
 						<button
 							type="button"
 							onClick={closeGallery}
-							className="absolute right-3 top-3 rounded-md border border-[#006B5F]/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-[#1e2b34] transition-colors hover:bg-white"
+							className="absolute right-3 top-3 rounded-md border border-tlc/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-ink transition-colors hover:bg-white"
 						>
 							Close
 						</button>
@@ -401,7 +401,7 @@ export default function TlcEngineProjectPage() {
 							<button
 								type="button"
 								onClick={showPrevious}
-								className="absolute left-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#006B5F]/35 bg-white/80 p-2.5 text-[#1e2b34] transition-colors hover:bg-white"
+								className="absolute left-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-tlc/35 bg-white/80 p-2.5 text-ink transition-colors hover:bg-white"
 								aria-label="Previous image"
 							>
 								<Image src={arrowIcon} alt="Previous" width={16} height={16} className="h-4 w-4 object-contain" />
@@ -410,7 +410,7 @@ export default function TlcEngineProjectPage() {
 							<button
 								type="button"
 								onClick={showNext}
-								className="absolute right-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#006B5F]/35 bg-white/80 p-2.5 text-[#1e2b34] transition-colors hover:bg-white"
+								className="absolute right-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-tlc/35 bg-white/80 p-2.5 text-ink transition-colors hover:bg-white"
 								aria-label="Next image"
 							>
 								<Image src={arrowIcon} alt="Next" width={16} height={16} className="h-4 w-4 rotate-180 object-contain" />
@@ -418,7 +418,7 @@ export default function TlcEngineProjectPage() {
 						</div>
 
 						<div className="mt-4 flex items-center justify-center">
-							<p className="rounded-full border border-[#006B5F]/35 bg-white/80 px-4 py-1.5 text-sm font-medium text-[#1e2b34]">
+							<p className="rounded-full border border-tlc/35 bg-white/80 px-4 py-1.5 text-sm font-medium text-ink">
 								{galleryIndex + 1} / {galleryImages.length}
 							</p>
 						</div>

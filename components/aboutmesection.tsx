@@ -246,13 +246,13 @@ export default function AboutMeSection() {
 	const heroHeight = 296 + 184 * sceneTwoOpacity;
 
 	return (
-		<section id="aboutme" ref={sectionRef} className="w-full bg-[#f5f7f4] px-6 py-10 sm:px-10 md:px-16 md:py-14">
+		<section id="aboutme" ref={sectionRef} className="w-full bg-page px-6 py-10 sm:px-10 md:px-16 md:py-14">
 			<div className="mx-auto w-full max-w-5xl">
-				<h2 className="text-center text-lg font-bold tracking-wide text-[#1e2b34] sm:text-xl md:text-2xl">
+				<h2 className="text-center text-lg font-bold tracking-wide text-ink sm:text-xl md:text-2xl">
 					ABOUT ME
 				</h2>
 
-				<div className="mt-8 grid gap-8 text-[#1e2b34] md:hidden">
+				<div className="mt-8 grid gap-8 text-ink md:hidden">
 					<div className="relative mx-auto aspect-3/4 w-full max-w-64 overflow-hidden rounded-[15px]">
 						<Image src={aboutA6} alt="Main about portrait" fill sizes="256px" className="object-cover" />
 					</div>
@@ -261,7 +261,7 @@ export default function AboutMeSection() {
 						<p className="mt-2 text-2xl font-semibold leading-tight">Programming Languages Experience</p>
 						<p className="mt-6 text-3xl font-semibold leading-tight">Leonard L. Forrosuelo</p>
 						<p className="mt-2 text-lg font-semibold">BS Computer Engineering student</p>
-						<p className="mt-4 text-base leading-relaxed text-[#5b6670]">
+						<p className="mt-4 text-base leading-relaxed text-muted">
 							I am a curious and driven individual who enjoys exploring new ideas and improving my skills
 							through hands-on experience. I find joy in creating useful solutions, working with others,
 							and turning concepts into real applications. I am always eager to learn, grow, and take on
@@ -292,7 +292,7 @@ export default function AboutMeSection() {
 					>
 						<div className="relative h-90 w-full max-w-170">
 							<div className="absolute left-14 top-6 h-28 w-28 rounded-full bg-[#8fd16a]/30 blur-2xl" />
-							<div className="absolute right-18 bottom-8 h-24 w-24 rounded-full bg-[#1e2b34]/25 blur-2xl" />
+							<div className="absolute right-18 bottom-8 h-24 w-24 rounded-full bg-ink/25 blur-2xl" />
 
 							<div
 								className="absolute left-8 top-14 z-10 h-36 w-52 cursor-pointer overflow-hidden rounded-[15px] transition-transform duration-300 ease-out hover:-translate-y-1 hover:scale-105 sm:h-40 sm:w-56"
@@ -331,7 +331,7 @@ export default function AboutMeSection() {
 						}}
 					>
 						<div
-							className="text-[#1e2b34]"
+							className="text-ink"
 							style={{
 								opacity: textOpacity,
 								transform: `translateY(${textTranslateY}px)`,
@@ -345,7 +345,7 @@ export default function AboutMeSection() {
 
 							<p className="mt-10 text-5xl font-semibold leading-tight">Leonard L. Forrosuelo</p>
 							<p className="mt-2 text-2xl font-semibold">BS Computer Engineering student</p>
-							<p className="mt-5 max-w-170 text-lg leading-relaxed text-[#5b6670]">
+							<p className="mt-5 max-w-170 text-lg leading-relaxed text-muted">
 								I am a curious and driven individual who enjoys exploring new ideas and
 								improving my skills through hands-on experience. I find joy in creating
 								useful solutions, working with others, and turning concepts into real
