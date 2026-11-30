@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { useTheme } from "./usetheme";
 import myLogo from "../assets/navbar/mylogo.png";
 
 const navLinks = [
@@ -15,22 +16,10 @@ const navLinks = [
 
 export default function Navbar() {
 	const [isVisible, setIsVisible] = useState(true);
-	const [isDarkMode, setIsDarkMode] = useState(false);
+	const { isDarkMode, toggleDarkMode } = useTheme();
 	const [menuOpen, setMenuOpen] = useState(false);
 
-	const applyTheme = (dark: boolean) => {
-		document.documentElement.classList.toggle("dark-mode", dark);
-		document.body.classList.toggle("dark-mode", dark);
-	};
 
-	const toggleDarkMode = () => {
-		setIsDarkMode((prev) => {
-			const next = !prev;
-			applyTheme(next);
-			window.localStorage.setItem("theme", next ? "dark" : "light");
-			return next;
-		});
-	};
 
 	const handleNavClick = (event: React.MouseEvent<HTMLAnchorElement>, targetId: string) => {
 		event.preventDefault();
@@ -43,13 +32,6 @@ export default function Navbar() {
 		window.scrollTo({ top, behavior: "smooth" });
 	};
 
-	useEffect(() => {
-		const savedTheme = window.localStorage.getItem("theme");
-		const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-		const shouldUseDark = savedTheme ? savedTheme === "dark" : prefersDark;
-		setIsDarkMode(shouldUseDark);
-		applyTheme(shouldUseDark);
-	}, []);
 
 	useEffect(() => {
 		const firstSection = document.getElementById("about");

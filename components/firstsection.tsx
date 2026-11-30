@@ -4,8 +4,6 @@ import Image from "next/image";
 import { Damion } from "next/font/google";
 import { useEffect, useRef, useState } from "react";
 import myFace from "../assets/firstpage/MyFace.png";
-import myFace2 from "../assets/firstpage/myface2.png";
-import myFace3 from "../assets/firstpage/myface3.png";
 import myFace4 from "../assets/firstpage/myface4.png";
 import facebookIcon from "../assets/footer/facebook.png";
 import githubIcon from "../assets/footer/github.png";

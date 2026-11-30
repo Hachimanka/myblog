@@ -48,6 +48,13 @@ export default function LemivonProjectPage() {
 	const [dragOffset, setDragOffset] = useState(0);
 	const [isDragging, setIsDragging] = useState(false);
 
+	const closeGallery = () => {
+		dragStartXRef.current = null;
+		setDragOffset(0);
+		setIsDragging(false);
+		setIsGalleryOpen(false);
+	};
+
 	const showPrevious = () => {
 		setGalleryIndex((prev) => (prev - 1 + galleryImages.length) % galleryImages.length);
 	};
@@ -217,21 +224,24 @@ export default function LemivonProjectPage() {
 		if (!isGalleryOpen) return;
 
 		const onKeyDown = (event: KeyboardEvent) => {
-			if (event.key === "ArrowLeft") showPrevious();
-			if (event.key === "ArrowRight") showNext();
-			if (event.key === "Escape") setIsGalleryOpen(false);
+			if (event.key === "ArrowLeft") {
+				setGalleryIndex((prev) => (prev - 1 + galleryImages.length) % galleryImages.length);
+			}
+			if (event.key === "ArrowRight") {
+				setGalleryIndex((prev) => (prev + 1) % galleryImages.length);
+			}
+			if (event.key === "Escape") {
+				dragStartXRef.current = null;
+				setDragOffset(0);
+				setIsDragging(false);
+				setIsGalleryOpen(false);
+			}
 		};
 
 		window.addEventListener("keydown", onKeyDown);
 		return () => window.removeEventListener("keydown", onKeyDown);
-	}, [isGalleryOpen]);
+	}, [isGalleryOpen, galleryImages.length]);
 
-	useEffect(() => {
-		if (isGalleryOpen) return;
-		dragStartXRef.current = null;
-		setDragOffset(0);
-		setIsDragging(false);
-	}, [isGalleryOpen]);
 
 	return (
 		<main className="min-h-screen bg-[#d7d9e1]">
@@ -350,7 +360,7 @@ export default function LemivonProjectPage() {
 			{isGalleryOpen && (
 				<div
 					className="fixed inset-0 z-70 flex items-center justify-center bg-[#1b3553]/35 px-4 backdrop-blur-[2px]"
-					onClick={() => setIsGalleryOpen(false)}
+					onClick={closeGallery}
 				>
 					<div
 						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#eef7fb]/88 via-[#dff0f6]/86 to-[#d3e8f1]/84 p-4 shadow-[0_20px_60px_rgba(27,53,83,0.22)] backdrop-blur-md md:p-6"
@@ -358,7 +368,7 @@ export default function LemivonProjectPage() {
 					>
 						<button
 							type="button"
-							onClick={() => setIsGalleryOpen(false)}
+							onClick={closeGallery}
 							className="absolute right-3 top-3 rounded-md border border-[#0f8a9c]/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-[#1b3553] transition-colors hover:bg-white"
 						>
 							Close

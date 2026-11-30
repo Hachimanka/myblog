@@ -29,7 +29,7 @@ export default function SecondLastSection() {
 		<section className="w-full bg-[#d7d9e1] px-6 pb-12 pt-4 sm:px-10 md:px-16 md:pb-25 md:pt-6">
 			<div className="mx-auto w-full max-w-6xl">
 				<p className="text-center text-xl font-semibold text-[#505b6d] sm:text-2xl">
-					"Passion powers my work, curiosity shapes my innovation."
+					&ldquo;Passion powers my work, curiosity shapes my innovation.&rdquo;
 				</p>
 
 				<div className="mt-10 grid gap-8 sm:grid-cols-2 md:mt-12 md:grid-cols-3 md:gap-10">

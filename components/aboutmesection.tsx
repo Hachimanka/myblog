@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import aboutA1 from "../assets/aboutme/A1.jpeg";
 import aboutA2 from "../assets/aboutme/A2.jpeg";
-import aboutA3 from "../assets/aboutme/A3.jpeg";
 import aboutA4 from "../assets/aboutme/A4.jpeg";
 import aboutA5 from "../assets/aboutme/A5.jpg";
 import aboutA6 from "../assets/aboutme/A6.jpg";
