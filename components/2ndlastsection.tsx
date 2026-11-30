@@ -26,9 +26,9 @@ const organizationItems = [
 
 export default function SecondLastSection() {
 	return (
-		<section className="w-full bg-[#f5f7f4] px-6 pb-12 pt-4 sm:px-10 md:px-16 md:pb-25 md:pt-6">
+		<section className="w-full bg-page px-6 pb-12 pt-4 sm:px-10 md:px-16 md:pb-25 md:pt-6">
 			<div className="mx-auto w-full max-w-6xl">
-				<p className="text-center text-xl font-semibold text-[#1e2b34] sm:text-2xl">
+				<p className="text-center text-xl font-semibold text-ink sm:text-2xl">
 					&ldquo;Passion powers my work, curiosity shapes my innovation.&rdquo;
 				</p>
 
@@ -42,7 +42,7 @@ export default function SecondLastSection() {
 								height={56}
 								className="h-11 w-11 shrink-0 cursor-pointer rounded-[15px] object-contain transition-transform duration-300 ease-out hover:-translate-y-1 hover:scale-110 motion-safe:hover:animate-bounce active:scale-95 md:h-13 md:w-13"
 							/>
-							<div className="leading-tight text-[#1e2b34]">
+							<div className="leading-tight text-ink">
 								<p className="text-lg font-semibold md:text-xl">{item.title}</p>
 								<p className="mt-1 text-sm font-medium md:text-base">{item.subtitle}</p>
 							</div>

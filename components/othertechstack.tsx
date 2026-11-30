@@ -73,7 +73,7 @@ export default function OtherTechStack() {
 	}, []);
 
 	return (
-		<section className="w-full bg-[#1e2b34] px-6 py-10 sm:px-10 md:px-16 md:py-12">
+		<section className="w-full bg-band px-6 py-10 sm:px-10 md:px-16 md:py-12">
 			<div className="mx-auto w-full max-w-5xl overflow-hidden">
 				<h2 className="text-center text-lg font-bold tracking-wide text-white sm:text-xl md:text-2xl">
 					OTHER EXPERIENCED TECH STACK
