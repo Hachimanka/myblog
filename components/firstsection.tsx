@@ -142,28 +142,28 @@ export default function FirstSection() {
 				<div
 					className={`slide-in-top-down ${hoverClass} absolute left-[20%] top-0 h-[42%] w-[46%] rounded-b-2xl bg-brand-block`}
 				/>
-				{/* Light block from the left edge down to the bottom */}
+				{/* Light block from the left edge down to the bottom. The photo lives inside it and is
+				    sized from the block's height, so the two always line up (as in the original design). */}
 				<div
-					className={`slide-in-left-right ${hoverClass} absolute bottom-0 left-0 h-[60%] w-[47%] rounded-tr-2xl bg-brand-tint`}
-				/>
-
-				{/* Photo standing on the bottom edge */}
-				<div className="absolute bottom-0 left-[24%] z-10 w-[clamp(15rem,min(26vw,50svh),30rem)] -translate-x-1/2">
-					<div className="pointer-events-none absolute left-1/2 top-[-8%] aspect-square w-[118%] -translate-x-1/2 rounded-full border border-brand/25" />
-					<div className="pointer-events-none absolute left-1/2 top-[4%] aspect-square w-[86%] -translate-x-1/2 rounded-full border border-brand/35" />
-					<div
-						className={`${pictureMotionClass} relative`}
-						onMouseEnter={() => setIsFaceHovered(true)}
-						onMouseLeave={() => setIsFaceHovered(false)}
-					>
-						<Image
-							src={isFaceHovered ? myFace4 : myFace}
-							alt="Leonard profile"
-							width={360}
-							height={380}
-							sizes="(min-width: 1280px) 480px, 30vw"
-							className="block h-auto w-full object-contain"
-						/>
+					className={`slide-in-left-right ${hoverClass} absolute bottom-0 left-0 z-10 h-[62%] w-[47%] rounded-tr-2xl bg-brand-tint`}
+				>
+					<div className="absolute bottom-0 left-1/2 aspect-[360/380] h-[86%] max-w-[90%] -translate-x-1/2">
+						<div className="pointer-events-none absolute left-1/2 top-[-12%] aspect-square w-[98%] -translate-x-1/2 rounded-full border border-brand/25" />
+						<div className="pointer-events-none absolute left-1/2 top-[-1%] aspect-square w-[70%] -translate-x-1/2 rounded-full border border-brand/35" />
+						<div
+							className={`${pictureMotionClass} relative h-full`}
+							onMouseEnter={() => setIsFaceHovered(true)}
+							onMouseLeave={() => setIsFaceHovered(false)}
+						>
+							<Image
+								src={isFaceHovered ? myFace4 : myFace}
+								alt="Leonard profile"
+								width={360}
+								height={380}
+								sizes="(min-width: 1280px) 480px, 30vw"
+								className="block h-full w-full object-contain object-bottom"
+							/>
+						</div>
 					</div>
 				</div>
 
