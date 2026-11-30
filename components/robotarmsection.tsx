@@ -19,7 +19,7 @@ export default function RobotArmSection() {
 	const [modelLoaded, setModelLoaded] = useState(false);
 
 	return (
-		<section id="robotarm" className="w-full bg-[#1b2330] px-4 py-14 text-white sm:px-6 md:px-10 md:py-20">
+		<section id="robotarm" className="w-full bg-[#0f1419] px-4 py-14 text-white sm:px-6 md:px-10 md:py-20">
 			<div className="mx-auto w-full max-w-7xl">
 				<div className="mx-auto max-w-3xl text-center">
 					<p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8fd16a]">Robot Arm</p>
@@ -46,12 +46,12 @@ export default function RobotArmSection() {
 						>
 							Your browser can&apos;t play this video.
 						</video>
-						<figcaption className="bg-[#141a24] px-4 py-2 text-xs text-white/55">
+						<figcaption className="bg-[#0b0f13] px-4 py-2 text-xs text-white/55">
 							RoboCoach promo. Music: &ldquo;Inspired&rdquo; by Kevin MacLeod (incompetech.com), CC BY 4.0.
 						</figcaption>
 					</figure>
 
-					<div className="rounded-2xl bg-[#232d3d] p-5 sm:p-6">
+					<div className="rounded-2xl bg-[#1a232b] p-5 sm:p-6">
 						<h3 className="text-lg font-semibold">Build specs</h3>
 						<dl className="mt-4 grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
 							{specs.map((spec) => (
@@ -89,14 +89,14 @@ export default function RobotArmSection() {
 						target="_blank"
 						rel="noreferrer"
 						className="group relative mt-5 flex aspect-4/3 items-center justify-center overflow-hidden rounded-2xl bg-cover bg-center shadow-[0_20px_50px_rgba(0,0,0,0.35)] sm:aspect-video lg:hidden"
-						style={{ backgroundImage: "linear-gradient(rgba(19,23,31,0.5), rgba(19,23,31,0.8)), url(/robocoach/poster.jpg)" }}
+						style={{ backgroundImage: "linear-gradient(rgba(15,20,25,0.5), rgba(15,20,25,0.8)), url(/robocoach/poster.jpg)" }}
 					>
-						<span className="rounded-full bg-[#8fd16a] px-6 py-3 text-base font-semibold text-[#13171f] shadow-lg transition-transform group-hover:scale-105">
+						<span className="rounded-full bg-[#8fd16a] px-6 py-3 text-base font-semibold text-[#0b0f13] shadow-lg transition-transform group-hover:scale-105">
 							Open interactive 3D model ↗
 						</span>
 					</a>
 
-					<div className="relative mt-5 hidden h-[min(88svh,860px)] min-h-140 overflow-hidden lg:block rounded-2xl bg-[#13171f] shadow-[0_20px_50px_rgba(0,0,0,0.35)]">
+					<div className="relative mt-5 hidden h-[min(88svh,860px)] min-h-140 overflow-hidden lg:block rounded-2xl bg-[#0b0f13] shadow-[0_20px_50px_rgba(0,0,0,0.35)]">
 						{modelLoaded ? (
 							<iframe
 								src={MODEL_URL}
@@ -110,9 +110,9 @@ export default function RobotArmSection() {
 								type="button"
 								onClick={() => setModelLoaded(true)}
 								className="group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-cover bg-center"
-								style={{ backgroundImage: "linear-gradient(rgba(19,23,31,0.55), rgba(19,23,31,0.8)), url(/robocoach/poster.jpg)" }}
+								style={{ backgroundImage: "linear-gradient(rgba(15,20,25,0.55), rgba(15,20,25,0.8)), url(/robocoach/poster.jpg)" }}
 							>
-								<span className="rounded-full bg-[#8fd16a] px-6 py-3 text-base font-semibold text-[#13171f] shadow-lg transition-transform group-hover:scale-105">
+								<span className="rounded-full bg-[#8fd16a] px-6 py-3 text-base font-semibold text-[#0b0f13] shadow-lg transition-transform group-hover:scale-105">
 									Load interactive 3D model
 								</span>
 								<span className="text-sm text-white/70">About 0.7 MB · drag to orbit, scroll to zoom</span>

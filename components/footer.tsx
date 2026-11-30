@@ -11,7 +11,7 @@ export default function Footer() {
 	const iconHoverClass = "h-3.5 w-3.5 object-contain transition-transform duration-200 ease-out group-hover:scale-110 group-hover:-translate-y-0.5 motion-safe:group-hover:animate-bounce";
 
 	return (
-		<footer id="contact" className="w-full bg-[#355477] px-6 py-8 text-white sm:px-10 md:px-16 md:py-10">
+		<footer id="contact" className="w-full bg-[#0f1419] px-6 py-8 text-white sm:px-10 md:px-16 md:py-10">
 			<div className="mx-auto flex min-h-65 w-full max-w-6xl flex-col">
 				<div className="flex items-start justify-between">
 					<h2 className="text-3xl font-semibold tracking-wide">Contact Me</h2>

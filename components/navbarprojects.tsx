@@ -11,7 +11,7 @@ type NavbarProjectsProps = {
 	backHref?: string;
 };
 
-export default function NavbarProjects({ backgroundColor = "#49627a", backHref = "/" }: NavbarProjectsProps) {
+export default function NavbarProjects({ backgroundColor = "#1e2b34", backHref = "/" }: NavbarProjectsProps) {
 	const { isDarkMode, toggleDarkMode } = useTheme();
 
 

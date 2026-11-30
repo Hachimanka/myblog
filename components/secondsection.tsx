@@ -11,7 +11,7 @@ function CornerArrow({ align }: { align: "left" | "right" }) {
 
 	return (
 		<span
-			className={`absolute ${side} bottom-3 inline-flex h-6 w-6 items-center justify-center rounded-full text-[#5a6275]`}
+			className={`absolute ${side} bottom-3 inline-flex h-6 w-6 items-center justify-center rounded-full text-[#5b6670]`}
 			aria-hidden="true"
 		>
 			<svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor">
@@ -84,10 +84,10 @@ export default function SecondSection() {
 		<section
 			id="projects"
 			ref={sectionRef}
-			className="mt-10 w-full bg-[#d7d9e1] px-4 pb-14 pt-0 sm:mt-12 sm:px-6 md:mt-14 md:px-10 md:pt-0"
+			className="mt-10 w-full bg-[#f5f7f4] px-4 pb-14 pt-0 sm:mt-12 sm:px-6 md:mt-14 md:px-10 md:pt-0"
 		>
 			<div className="mx-auto w-full max-w-6xl">
-				<h2 className="mb-5 text-center text-3xl font-semibold text-[#545c6e] md:mb-6 md:text-4xl">
+				<h2 className="mb-5 text-center text-3xl font-semibold text-[#1e2b34] md:mb-6 md:text-4xl">
 					<span className="inline-block">{typedTitle}</span>
 				</h2>
 
@@ -99,7 +99,7 @@ export default function SecondSection() {
 						aria-label="Open all projects page"
 					>
 						<article
-							className="group relative mt-8 rounded-2xl bg-[#d7d9e1] px-5 pb-10 pt-6 transition-[background-color,box-shadow] duration-300 ease-out hover:bg-[#dfe2e8] hover:shadow-[0_16px_40px_rgba(62,76,98,0.26)] md:mt-18 md:px-8 md:pb-8"
+							className="group relative mt-8 rounded-2xl bg-[#f5f7f4] px-5 pb-10 pt-6 transition-[background-color,box-shadow] duration-300 ease-out hover:bg-[#ffffff] hover:shadow-[0_16px_40px_rgba(30,43,52,0.26)] md:mt-18 md:px-8 md:pb-8"
 							style={{ animation: "slideInCard 4000ms ease-out both" }}
 						>
 						<div className="grid items-center gap-4 transition-transform duration-300 ease-out group-hover:scale-[1.01] md:grid-cols-[1fr_1.8fr] md:gap-6">
@@ -115,7 +115,7 @@ export default function SecondSection() {
 
 							<div className="md:pr-15">
 								<h3 className="text-3xl font-semibold text-[#0f8a9c]">Lemivon</h3>
-								<p className="mt-2 text-justify text-base leading-relaxed text-[#29496c] md:text-lg">
+								<p className="mt-2 text-justify text-base leading-relaxed text-[#3b4852] md:text-lg">
 									Lemivon is a modern study platform that uses AI to help users
 									organize materials and improve learning efficiency. I was
 									responsible for the backend development and contributed to
@@ -136,13 +136,13 @@ export default function SecondSection() {
 						aria-label="Open all projects page"
 					>
 						<article
-							className="group relative rounded-2xl bg-[#d7d9e1] px-5 pb-10 pt-6 transition-[background-color,box-shadow] duration-300 ease-out hover:bg-[#dfe2e8] hover:shadow-[0_16px_40px_rgba(62,76,98,0.26)] md:px-8 md:pb-8"
+							className="group relative rounded-2xl bg-[#f5f7f4] px-5 pb-10 pt-6 transition-[background-color,box-shadow] duration-300 ease-out hover:bg-[#ffffff] hover:shadow-[0_16px_40px_rgba(30,43,52,0.26)] md:px-8 md:pb-8"
 							style={{ animation: "slideInLeftRight 4000ms ease-out both" }}
 						>
 						<div className="grid items-center gap-4 transition-transform duration-300 ease-out group-hover:scale-[1.01] md:grid-cols-[1.8fr_1fr] md:gap-6">
 							<div className="order-2 md:order-1 md:pl-15">
 								<h3 className="text-3xl font-semibold text-[#a50817]">TecnnecT</h3>
-								<p className="mt-2 text-justify text-base leading-relaxed text-[#29496c] md:text-lg">
+								<p className="mt-2 text-justify text-base leading-relaxed text-[#3b4852] md:text-lg">
 									TecnecT is a web app for campus rentals, lost-and-found,
 									and messaging, where I led development, handled the
 									backend, and contributed to the frontend including system

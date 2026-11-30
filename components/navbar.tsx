@@ -62,7 +62,7 @@ export default function Navbar() {
 
 	return (
 		<header
-			className={`fixed inset-x-0 top-0 z-50 w-full bg-[#49627a] text-white transition-transform duration-500 ease-out ${isVisible || menuOpen ? "translate-y-0" : "-translate-y-full"}`}
+			className={`fixed inset-x-0 top-0 z-50 w-full bg-[#1e2b34] text-white transition-transform duration-500 ease-out ${isVisible || menuOpen ? "translate-y-0" : "-translate-y-full"}`}
 		>
 			<div className="mx-auto w-full max-w-7xl px-4 py-2 sm:px-6 md:px-8 lg:px-12">
 				<div className="flex items-center justify-between gap-3">

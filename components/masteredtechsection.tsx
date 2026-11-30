@@ -127,7 +127,7 @@ export default function MasteredTechSection() {
 	}, []);
 
 	return (
-		<section id="skills" className="w-full bg-[#49627a] px-6 py-12 sm:px-10 md:px-16 md:py-14">
+		<section id="skills" className="w-full bg-[#1e2b34] px-6 py-12 sm:px-10 md:px-16 md:py-14">
 			<div className="mx-auto w-full max-w-5xl">
 				<h2 ref={titleRef} className="text-center text-lg font-bold tracking-wide text-white sm:text-xl md:text-2xl">
 					<span className="inline-block">{typedTitle}</span>
