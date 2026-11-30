@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f7f4;
+  --foreground: #1e2b34;
 }
 
 @theme inline {
@@ -24,7 +24,7 @@ body {
   padding: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: "Century Gothic", CenturyGothic, "Apple Gothic", sans-serif;
+  font-family: var(--font-poppins), "Century Gothic", CenturyGothic, sans-serif;
 }
 
 html,
@@ -40,6 +40,7 @@ html.dark-mode img,
 html.dark-mode picture,
 html.dark-mode video,
 html.dark-mode canvas,
+html.dark-mode iframe,
 html.dark-mode svg {
   filter: invert(1) hue-rotate(180deg);
 }
@@ -100,7 +101,7 @@ html.dark-mode svg {
 @keyframes typingCaret {
   0%,
   49% {
-    border-right-color: rgba(255, 255, 255, 0.9);
+    border-right-color: rgba(30, 43, 52, 0.9);
   }
   50%,
   100% {
@@ -169,7 +170,7 @@ html.dark-mode svg {
   display: inline-block;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 2px solid rgba(255, 255, 255, 0.9);
+  border-right: 2px solid rgba(30, 43, 52, 0.9);
   animation:
     typingReveal 2100ms steps(24, end) 250ms infinite alternate,
     typingCaret 900ms steps(1, end) 250ms infinite;
@@ -180,7 +181,7 @@ html.dark-mode svg {
   display: inline-block;
   overflow: hidden;
   white-space: nowrap;
-  border-right: 2px solid rgba(84, 92, 110, 0.9);
+  border-right: 2px solid rgba(30, 43, 52, 0.9);
   animation:
     typingReveal 1200ms steps(11, end) both,
     typingCaret 700ms steps(1, end) 1200ms 2;

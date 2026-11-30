@@ -231,7 +231,7 @@ export default function TecnnectProjectPage() {
 
 
 	return (
-		<main className="min-h-screen bg-[#d7d9e1]">
+		<main className="min-h-screen bg-[#f5f7f4]">
 			<NavbarProjects backgroundColor="#a50817" backHref="/allprojects" />
 
 			<div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 md:px-10">
@@ -257,7 +257,7 @@ export default function TecnnectProjectPage() {
 								href="https://teknnect-1c19d.web.app"
 								target="_blank"
 								rel="noreferrer"
-								className="text-sm font-medium text-[#1b3553] underline-offset-2 hover:underline"
+								className="text-sm font-medium text-[#1e2b34] underline-offset-2 hover:underline"
 							>
 								teknnect-1c19d.web.app
 							</Link>
@@ -273,7 +273,7 @@ export default function TecnnectProjectPage() {
 							className={detailVisible[0] ? "slide-in-card" : "opacity-0"}
 						>
 							<h2 className="text-2xl font-semibold text-[#a50817] md:text-2xl">Description</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1b3553]">
+							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
 								TecnnecT is a web app for campus rentals, lost-and-found, and messaging.
 								I led development, handled backend architecture, and contributed to frontend
 								implementation to deliver a practical and reliable platform.
@@ -288,7 +288,7 @@ export default function TecnnectProjectPage() {
 							className={detailVisible[1] ? "slide-in-card" : "opacity-0"}
 						>
 							<h2 className="text-2xl font-semibold text-[#a50817] md:text-2xl">Role</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1b3553]">
+							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
 								I worked on backend APIs, database design, authentication, and real-time
 								messaging features, while also supporting key frontend integrations and
 								overall product quality.
@@ -303,7 +303,7 @@ export default function TecnnectProjectPage() {
 							className={detailVisible[2] ? "slide-in-card" : "opacity-0"}
 						>
 							<h2 className="text-2xl font-semibold text-[#a50817] md:text-2xl">Challenges and Solution</h2>
-							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1b3553]">
+							<p className="mt-2 text-justify text-lg leading-relaxed text-[#1e2b34]">
 								One challenge was coordinating multiple features with smooth performance.
 								I optimized API responses, improved data handling, and refined system
 								structure to keep the app responsive and maintainable.
@@ -322,7 +322,7 @@ export default function TecnnectProjectPage() {
 								setGalleryIndex(0);
 								setIsGalleryOpen(true);
 							}}
-							className={`${quickUiVisible ? "slide-in-left-right" : "opacity-0"} group relative inline-flex rounded-2xl bg-transparent p-3 transition-shadow duration-300 ease-out hover:shadow-[0_16px_36px_rgba(27,53,83,0.24)]`}
+							className={`${quickUiVisible ? "slide-in-left-right" : "opacity-0"} group relative inline-flex rounded-2xl bg-transparent p-3 transition-shadow duration-300 ease-out hover:shadow-[0_16px_36px_rgba(30,43,52,0.24)]`}
 							aria-label="Open TecnnecT gallery"
 						>
 							<Image
@@ -343,17 +343,17 @@ export default function TecnnectProjectPage() {
 
 			{isGalleryOpen && (
 				<div
-					className="fixed inset-0 z-70 flex items-center justify-center bg-[#1b3553]/35 px-4 backdrop-blur-[2px]"
+					className="fixed inset-0 z-70 flex items-center justify-center bg-[#1e2b34]/35 px-4 backdrop-blur-[2px]"
 					onClick={closeGallery}
 				>
 					<div
-						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#eef7fb]/88 via-[#f8e4e6]/86 to-[#f1d6da]/84 p-4 shadow-[0_20px_60px_rgba(27,53,83,0.22)] backdrop-blur-md md:p-6"
+						className="relative w-full max-w-5xl rounded-3xl border border-white/55 bg-linear-to-br from-[#eef7fb]/88 via-[#f8e4e6]/86 to-[#f1d6da]/84 p-4 shadow-[0_20px_60px_rgba(30,43,52,0.22)] backdrop-blur-md md:p-6"
 						onClick={(event) => event.stopPropagation()}
 					>
 						<button
 							type="button"
 							onClick={closeGallery}
-							className="absolute right-3 top-3 rounded-md border border-[#a50817]/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-[#1b3553] transition-colors hover:bg-white"
+							className="absolute right-3 top-3 rounded-md border border-[#a50817]/30 bg-white/75 px-2.5 py-1 text-sm font-semibold text-[#1e2b34] transition-colors hover:bg-white"
 						>
 							Close
 						</button>
@@ -384,7 +384,7 @@ export default function TecnnectProjectPage() {
 							</div>
 
 							<div
-								className={`relative z-20 mx-auto h-full w-[64%] overflow-hidden rounded-xl border border-white/80 bg-white/65 shadow-[0_10px_28px_rgba(27,53,83,0.22)] ${isDragging ? "cursor-grabbing" : "cursor-grab"}`}
+								className={`relative z-20 mx-auto h-full w-[64%] overflow-hidden rounded-xl border border-white/80 bg-white/65 shadow-[0_10px_28px_rgba(30,43,52,0.22)] ${isDragging ? "cursor-grabbing" : "cursor-grab"}`}
 								onPointerDown={onGalleryDragStart}
 								onPointerMove={onGalleryDragMove}
 								onPointerUp={onGalleryDragEnd}
@@ -405,7 +405,7 @@ export default function TecnnectProjectPage() {
 							<button
 								type="button"
 								onClick={showPrevious}
-								className="absolute left-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#a50817]/35 bg-white/80 p-2.5 text-[#1b3553] transition-colors hover:bg-white"
+								className="absolute left-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#a50817]/35 bg-white/80 p-2.5 text-[#1e2b34] transition-colors hover:bg-white"
 								aria-label="Previous image"
 							>
 								<Image src={arrowIcon} alt="Previous" width={16} height={16} className="h-4 w-4 object-contain" />
@@ -414,7 +414,7 @@ export default function TecnnectProjectPage() {
 							<button
 								type="button"
 								onClick={showNext}
-								className="absolute right-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#a50817]/35 bg-white/80 p-2.5 text-[#1b3553] transition-colors hover:bg-white"
+								className="absolute right-3 top-1/2 z-30 -translate-y-1/2 rounded-full border border-[#a50817]/35 bg-white/80 p-2.5 text-[#1e2b34] transition-colors hover:bg-white"
 								aria-label="Next image"
 							>
 								<Image src={arrowIcon} alt="Next" width={16} height={16} className="h-4 w-4 rotate-180 object-contain" />
@@ -422,7 +422,7 @@ export default function TecnnectProjectPage() {
 						</div>
 
 						<div className="mt-4 flex items-center justify-center">
-							<p className="rounded-full border border-[#a50817]/35 bg-white/80 px-4 py-1.5 text-sm font-medium text-[#1b3553]">
+							<p className="rounded-full border border-[#a50817]/35 bg-white/80 px-4 py-1.5 text-sm font-medium text-[#1e2b34]">
 								{galleryIndex + 1} / {galleryImages.length}
 							</p>
 						</div>

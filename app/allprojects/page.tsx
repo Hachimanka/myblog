@@ -144,13 +144,13 @@ export default function AllProjectsPage() {
 	}, []);
 
 	return (
-		<main className="min-h-screen bg-[#d7d9e1]">
+		<main className="min-h-screen bg-[#f5f7f4]">
 			<NavbarProjects />
 
 			<div className="px-4 py-10 sm:px-6 md:px-10">
 			<div className="mx-auto w-full max-w-6xl">
 				<div ref={titleRef} className="mb-8 text-center">
-					<h1 className="text-3xl font-semibold text-[#545c6e] md:text-4xl">
+					<h1 className="text-3xl font-semibold text-[#1e2b34] md:text-4xl">
 						<span className="inline-block">{typedTitle}</span>
 					</h1>
 				</div>
@@ -164,7 +164,7 @@ export default function AllProjectsPage() {
 								cardRefs.current[index] = el;
 							}}
 							data-card-index={index}
-							className={`rounded-2xl bg-[#dfe2e8] px-5 pb-8 pt-6 shadow-[0_10px_26px_rgba(62,76,98,0.16)] transition-[transform,box-shadow,opacity] duration-300 ease-out hover:scale-[1.015] hover:shadow-[0_18px_38px_rgba(62,76,98,0.24)] md:px-24 ${cardVisible[index] ? (index % 2 === 0 ? "slide-in-card" : "slide-in-left-right") : "opacity-0"} ${project.name === "Lemivon" || project.name === "TecnnecT" || project.name === "StudyTa" || project.name === "TLC engine" ? "cursor-pointer" : ""}`}
+							className={`rounded-2xl bg-[#ffffff] px-5 pb-8 pt-6 shadow-[0_10px_26px_rgba(30,43,52,0.16)] transition-[transform,box-shadow,opacity] duration-300 ease-out hover:scale-[1.015] hover:shadow-[0_18px_38px_rgba(30,43,52,0.24)] md:px-24 ${cardVisible[index] ? (index % 2 === 0 ? "slide-in-card" : "slide-in-left-right") : "opacity-0"} ${project.name === "Lemivon" || project.name === "TecnnecT" || project.name === "StudyTa" || project.name === "TLC engine" ? "cursor-pointer" : ""}`}
 							style={cardSlideTiming}
 						>
 							<div className={`grid items-center gap-5 md:gap-6 ${index % 2 === 0 ? "md:grid-cols-[1fr_1.7fr]" : "md:grid-cols-[1.7fr_1fr]"}`}>
@@ -181,7 +181,7 @@ export default function AllProjectsPage() {
 									<h2 className="text-3xl font-semibold" style={{ color: project.accent }}>
 										{project.name}
 									</h2>
-									<p className="mt-2 text-justify text-base leading-relaxed text-[#29496c] md:text-lg">
+									<p className="mt-2 text-justify text-base leading-relaxed text-[#3b4852] md:text-lg">
 										{project.description}
 									</p>
 								</div>
